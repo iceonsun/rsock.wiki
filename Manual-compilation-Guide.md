@@ -31,5 +31,5 @@ If you insist on compiling your self, here are steps needed to be done:
 4. Edit CMakeFileLists.txt to include net, uv, wpcap, packet.
 7. cd build && cmake ..
 7. Open visual studio and then generate target.
-8. copy libnet.dll and libuv.dll generated in previous steps to build directory. Don't renmae dll files.
+8. copy libnet.dll and libuv.dll generated in previous steps to build directory. Don't rename dll files.
 9. And then you can execute binary now.
