@@ -65,8 +65,7 @@
 
 答：rsock数据传输是不可靠的，且没有流控。rsock仅仅是把kcptun发送过来的流量转发到rsock peer端。但kcptun的传输是可靠和快速的，所以在shadowsocks/browser看来数据也是可靠和快速的。
 
-[normal]: img/normal.png
-[shadowsocks]: img/shadowsocks.png
-[kcptun]: img/kcptun.png
-[rsock]: img/rsock.png
-
+[normal]: https://github.com/iceonsun/rsock/blob/master/doc/img/normal.png
+[shadowsocks]: https://github.com/iceonsun/rsock/blob/master/doc/img/shadowsocks.png
+[kcptun]: https://github.com/iceonsun/rsock/blob/master/doc/img/kcptun.png
+[rsock]: https://github.com/iceonsun/rsock/blob/master/doc/img/rsock.png
