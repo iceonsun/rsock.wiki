@@ -43,6 +43,10 @@
 
 **注意**： 这里发数据是通过libnet(一个跨平台的原始套接字库)，收数据是通过libpcap(跨平台的抓包库)，数据的收发并没有通过第2步建立的socket。
 
+---
+
+### 问题解答
+
 问题1：什么是faketcp？
 
 答：faketcp不存在于操作系统中，只是rsock构造的一条虚拟连接。fake_tcp的中的任意一个数据包，是通过libnet手动构造的(手动指定的srcip:srcport:dstip:dstport)，它的格式仍然是tcp的(仅仅是seq，ack不对，其他字段都正确）。
