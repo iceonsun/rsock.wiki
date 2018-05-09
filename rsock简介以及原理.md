@@ -65,6 +65,10 @@
 
 答：rsock数据传输是不可靠的，且没有流控。rsock仅仅是把kcptun发送过来的流量转发到rsock peer端。但kcptun的传输是可靠和快速的，所以在shadowsocks/browser看来数据也是可靠和快速的。
 
+问题5：Windows上的传输速度为什么远不如Mac和Linux？
+
+答：这个目前没法改变，Windows系统的回环网络(loopback)丢包太严重。主要数据传输速度变快了以后，kcptun<->rsock这个传输步骤丢包。而Mac/Linux上本地回环网络表现远远好于Windows。
+
 [normal]: https://github.com/iceonsun/rsock/blob/master/doc/img/normal.png
 [shadowsocks]: https://github.com/iceonsun/rsock/blob/master/doc/img/shadowsocks.png
 [kcptun]: https://github.com/iceonsun/rsock/blob/master/doc/img/kcptun.png
