@@ -17,6 +17,22 @@ To accelerate compilation, you can specify -jNumOfCpuCores. e.g make -j2
 **note**: libuv must be **libuv1-dev**, not libuv-dev. The libuv1-dev is the newer version.
 
 
+#### FreeBSD
+
+1. pkg install gcc cmake git libnet libuv libpcap
+1. git clone https://github.com/iceonsun/rsock.git
+3. cd rsock
+2. Edit CMakeLists.txt， After line `include_directory(./src/os/include/)`, add following lines:
+
+```
+link_directories(/usr/local/lib/)
+include_directories(/usr/local/include)
+```
+3. mkdir build && cd build
+4. cmake ..
+5. make
+
+
 #### Windows
 
 I suggest to use binary provided. If you want to compile yourself.
