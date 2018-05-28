@@ -5,7 +5,7 @@ Chinese version can be found [here](https://github.com/iceonsun/rsock/wiki/%E7%B
 Take Ubuntu as an example:
 
 ```
-sudo apt-get install g++ libuv1-dev libnet libpcap #note!It's libuv1-dev
+sudo apt-get install g++ libuv1-dev libnet1-dev libpcap-dev
 git clone https://github.com/iceonsun/rsock.git rsock
 cd rsock
 mkdir build && cd build
