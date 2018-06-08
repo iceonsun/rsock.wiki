@@ -29,8 +29,7 @@ link_directories(/usr/local/lib/)
 include_directories(/usr/local/include)
 ```
 3. mkdir build && cd build
-4. cmake ..
-5. make
+4. cmake -DRSOCK_RELEASE=1 .. && make
 
 
 #### Windows
