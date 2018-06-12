@@ -47,7 +47,7 @@ If you insist on compiling your self, here are steps needed to be done:
 4. cd path/to/rsock
 5. mkdir build
 5. Manually compile libdnet. I didn't manage compile it. The dnet.dll in rsock is extraced from libdnet source code. Recompiled those code output the .dll.
-6. Copy libnet.lib, wpcap.lib, Packet.lib, libdnet and libuv.lib to build. And rename them to net.lib, uv.lib.
+6. Copy libnet.lib, wpcap.lib, Packet.lib, dnet.dll and libuv.lib to build. And rename them to net.lib, uv.lib.
 4. Edit CMakeFileLists.txt to include net, uv, wpcap, packet.
 7. cd build && cmake ..
 7. Open visual studio and then generate target.
